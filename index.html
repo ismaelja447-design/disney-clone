@@ -1,121 +1,106 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Disney+ Clone</title>
+    <title>Disney Clone</title>
     <link rel="stylesheet" href="css/style.css">
-    <!-- Google Font -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet">
 </head>
 <body>
-    <!-- HEADER -->
-    <header class="header">
-        <div class="container">
-            <h1 class="logo">
-                <img src="images/disney_icon.jpg" alt="Disney" class="logo-icon">
-                Disney
-            </h1>
-            <nav class="nav">
-                <a href="#" data-filter="all" class="active">Home</a>
-                <a href="#" data-filter="movie">Movies</a>
-                <a href="#" data-filter="series">Series</a>
-                <a href="#" data-filter="cartoon">Cartoons</a>
-                <button id="themeToggle" class="theme-toggle" aria-label="Toggle theme">
-                    🌙
-                </button>
-            </nav>
+
+<header class="header">
+    <div class="container">
+        <a href="#" class="logo">
+            <img src="images/disney_icon.jpg" class="logo-icon">
+            Disney<span style="opacity:0.5;">+</span>
+        </a>
+
+        <nav class="nav">
+            <a href="#" data-filter="all" class="active">Home</a>
+            <a href="#" data-filter="movie">Movies</a>
+            <a href="#" data-filter="series">Series</a>
+            <a href="#" data-filter="cartoon">Cartoons</a>
+        </nav>
+
+        <button id="themeToggle">🌙</button>
+    </div>
+</header>
+
+<section class="hero">
+    <div class="hero-container">
+        <div>
+            <h2>Your favorite movies<br>in one place</h2>
         </div>
-    </header>
+        <img src="images/mikki.png">
+    </div>
+</section>
 
-    <!-- HERO -->
-    <section class="hero">
-        <div class="hero-container">
-            <div class="hero-text">
-                <h2>Favorite movies in one place</h2>
-                <p>Marvel, Pixar, Star Wars and more</p>
-            </div>
-            <div class="hero-image">
-                <img src="images/mikki.png" alt="Mickey Mouse">
-            </div>
+<section class="movies container">
+    <h3 id="section-title">Popular Movies</h3>
+
+    <div class="movie-grid">
+
+        <!-- CARTOONS -->
+        <div class="movie-card" data-type="cartoon">
+            <img src="images/princess-frog.jpg">
+            <span>Princess and the Frog</span>
         </div>
-    </section>
 
-    <!-- MOVIES -->
-    <section class="movies container">
-        <h3 id="section-title">Popular Movies</h3>
-        <div class="movie-grid">
-            <!-- CARTOONS -->
-            <a href="#" class="movie-link">
-                <div class="movie-card" data-type="cartoon">
-                    <img src="images/princess-frog.jpg" alt="Princess and the Frog">
-                    <span>Princess and the Frog</span>
-                </div>
-            </a>
-
-            <a href="./indexx.html" class="movie-link">
-                <div class="movie-card" data-type="cartoon">
-                    <img src="images/Onward.jpg" alt="Onward">
-                    <span>Onward</span>
-                </div>
-            </a>
-
-            <a href="#" class="movie-link">
-                <div class="movie-card" data-type="cartoon">
-                    <img src="images/Incredibles2.jpg" alt="Incredibles 2">
-                    <span>Incredibles 2</span>
-                </div>
-            </a>
-
-            <a href="#" class="movie-link">
-                <div class="movie-card" data-type="cartoon">
-                    <img src="images/toy-story.jpg" alt="Toy Story">
-                    <span>Toy Story</span>
-                </div>
-            </a>
-
-            <!-- MOVIES -->
-            <a href="https://youtu.be/oeJ5SbItMTA" target="_blank" class="movie-link">
-                <div class="movie-card" data-type="movie">
-                    <img src="images/Avangers.jpg" alt="Avengers">
-                    <span>Avengers</span>
-                </div>
-            </a>
-
-            <a href="#" class="movie-link">
-                <div class="movie-card" data-type="movie">
-                    <img src="images/beauty_and_the_beast.jpg" alt="Beauty and the Beast">
-                    <span>Beauty and the Beast</span>
-                </div>
-            </a>
-
-            <a href="#" class="movie-link">
-                <div class="movie-card" data-type="movie">
-                    <img src="images/oz.jpg" alt="The wizard of oz 2">
-                    <span>The Wizard of Oz 2</span>
-                </div>
-            </a>
-
-            <!-- SERIES -->
-            <a href="#" class="movie-link">
-                <div class="movie-card" data-type="series">
-                    <img src="images/loki.jpg" alt="Loki">
-                    <span>Loki</span>
-                </div>
-            </a>
+        <div class="movie-card" data-type="cartoon">
+            <img src="images/Onward.jpg">
+            <span>Onward</span>
         </div>
-    </section>
 
-    <!-- FOOTER -->
-    <footer class="footer">
-        <div class="container">
-            <p>&copy; 2025 Disney Clone. Educational project only.</p>
+        <div class="movie-card" data-type="cartoon">
+            <img src="images/Incredibles2.jpg">
+            <span>Incredibles 2</span>
         </div>
-    </footer>
 
-    <!-- JS -->
-    <script src="js/main.js"></script>
+        <div class="movie-card" data-type="cartoon">
+            <img src="images/toy-story.jpg">
+            <span>Toy Story</span>
+        </div>
+
+        <!-- MOVIES -->
+        <div class="movie-card" data-type="movie">
+            <img src="images/Avangers.jpg">
+            <span>Avengers</span>
+        </div>
+
+        <div class="movie-card" data-type="movie">
+            <img src="images/beauty_and_the_beast.jpg">
+            <span>Beauty and the Beast</span>
+        </div>
+
+        <div class="movie-card" data-type="movie">
+            <img src="images/oz.jpg">
+            <span>The Wizard of Oz 2</span>
+        </div>
+
+        <!-- SERIES -->
+        <div class="movie-card" data-type="series">
+            <img src="images/loki.jpg">
+            <span>Loki</span>
+        </div>
+
+        
+        <div class="movie-card" data-type="movie">
+            <img src="images/Aladdin.jpg">
+            <span>TEST Aladdin</span>
+        </div>
+
+    </div>
+</section>
+
+<footer class="footer">
+    <p>© 2025 Disney Clone</p>
+</footer>
+
+<script type="module" src="js/main.js"></script>
 </body>
 </html>
+```
